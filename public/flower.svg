@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#a5432a" viewBox="-100 -100 200 200" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+      <defs><path id="petal" d="M0 -12 Q-39 -92 0 -95 Q39 -92 0 -12Z"/></defs>
+      <g id="quarter"><use href="#petal"/><use href="#petal" transform="rotate(30)"/><use href="#petal" transform="rotate(60)"/></g>
+      <use href="#quarter" transform="rotate(90)"/><use href="#quarter" transform="rotate(180)"/><use href="#quarter" transform="rotate(270)"/>
+      <circle r="8" fill="currentColor"/>
+    </svg>
